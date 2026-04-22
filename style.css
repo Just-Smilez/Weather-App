@@ -1,0 +1,161 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.2);
+  padding: 25px;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 20px;
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  color: white;
+}
+
+/* Title */
+.container h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* Search box */
+.search-box {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+/* Input */
+input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.2);
+  color: white;
+}
+
+input::placeholder {
+  color: #ddd;
+}
+
+/* Button */
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.3);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: rgba(255,255,255,0.5);
+}
+
+input, button {
+  margin-bottom: 10px;
+}
+
+/* Result */
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+}
+#result img {
+  margin-bottom: 10px;
+}
+
+#result h3 {
+  margin: 5px 0;
+}
+
+#result p {
+  margin: 3px 0;
+}
+
+/* Loader */
+.loader {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #4facfe;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  margin: 15px auto;
+  display: none;
+  animation: spin 1s linear infinite;
+}
+
+/* Dark mode */
+body.dark {
+  background: #121212;
+}
+
+body.dark .container {
+  background: #1e1e1e;
+  color: white;
+}
+
+body.dark input {
+  background: #333;
+  color: white;
+  border: none;
+}
+
+body.dark button {
+  background: #6b0202;
+}
+
+/* History */
+#history {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.history-item {
+  cursor: pointer;
+  color: #007bff;
+}
+
+/* Forecast */
+#forecast {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* 🔥 MOBILE FIX */
+@media (max-width: 400px) {
+  .search-box {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  input {
+    width: 100%;
+  }
+}

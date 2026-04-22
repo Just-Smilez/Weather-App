@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h2>🌤 Weather App</h2>
+
+    <div class="search-box">
+      <input type="text" id="city" placeholder="Enter city">
+      <button onclick="getWeather()">Search</button>
+      <button onclick="getLocationWeather()">📍 Use My Location</button>
+    </div>
+    <div id="loader" class="loader"></div>
+    <button onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+
+    <div id="history"></div>
+
+    <div id="forecast"></div>
+
+    <div id="result"></div>
+  </div>
+
+</body>
+</html>
